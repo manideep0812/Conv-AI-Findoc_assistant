@@ -1,7 +1,0 @@
-name: findoc
-channels:
-  - defaults
-dependencies:
-  - python=3.11
-  - pip
-prefix: /opt/anaconda3/envs/findoc

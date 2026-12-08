@@ -1,5 +1,6 @@
 pymupdf
 sentence-transformers
+transformers
 faiss-cpu
 numpy
 streamlit
