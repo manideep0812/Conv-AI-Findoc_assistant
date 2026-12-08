@@ -1,0 +1,113 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /opt/anaconda3/envs/findoc/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/naraharimanideep/Documents/Conv AI Assignment1/findoc-assistant
+plugins: anyio-4.16.0
+collecting ... collected 90 items
+
+tests/test_chunking.py::test_corpus_chunk_counts PASSED                  [  1%]
+tests/test_chunking.py::test_unique_chunk_ids PASSED                     [  2%]
+tests/test_chunking.py::test_token_limits PASSED                         [  3%]
+tests/test_chunking.py::test_source_metadata_preserved PASSED            [  4%]
+tests/test_chunking.py::test_financial_information_preserved PASSED      [  5%]
+tests/test_chunking.py::test_whitespace_normalization PASSED             [  6%]
+tests/test_chunking.py::test_footer_cleaning PASSED                      [  7%]
+tests/test_chunking.py::test_corpus_revision_deterministic PASSED        [  8%]
+tests/test_chunking.py::test_corpus_revision_changes PASSED              [ 10%]
+tests/test_chunking.py::test_chunks_share_corpus_revision PASSED         [ 11%]
+tests/test_chunking.py::test_deterministic_chunks PASSED                 [ 12%]
+tests/test_chunking.py::test_long_document_overlap PASSED                [ 13%]
+tests/test_chunking.py::test_no_overlap PASSED                           [ 14%]
+tests/test_chunking.py::test_short_document_single_chunk PASSED          [ 15%]
+tests/test_chunking.py::test_invalid_chunk_configuration[0-0] PASSED     [ 16%]
+tests/test_chunking.py::test_invalid_chunk_configuration[-100-0] PASSED  [ 17%]
+tests/test_chunking.py::test_invalid_chunk_configuration[200--1] PASSED  [ 18%]
+tests/test_chunking.py::test_invalid_chunk_configuration[200-200] PASSED [ 20%]
+tests/test_chunking.py::test_invalid_chunk_configuration[200-250] PASSED [ 21%]
+tests/test_chunking.py::test_empty_document_collection PASSED            [ 22%]
+tests/test_chunking.py::test_excessive_model_token_budget PASSED         [ 23%]
+tests/test_chunking.py::test_duplicate_source_record PASSED              [ 24%]
+tests/test_chunking.py::test_source_prefixes PASSED                      [ 25%]
+tests/test_ingestion.py::test_corpus_record_counts PASSED                [ 26%]
+tests/test_ingestion.py::test_pdf_page_provenance PASSED                 [ 27%]
+tests/test_ingestion.py::test_txt_section_provenance PASSED              [ 28%]
+tests/test_ingestion.py::test_financial_content_preserved PASSED         [ 30%]
+tests/test_ingestion.py::test_empty_pdf_page_skipped PASSED              [ 31%]
+tests/test_ingestion.py::test_pdf_without_extractable_text PASSED        [ 32%]
+tests/test_ingestion.py::test_corrupt_pdf PASSED                         [ 33%]
+tests/test_ingestion.py::test_empty_txt PASSED                           [ 34%]
+tests/test_ingestion.py::test_plain_txt_without_sections PASSED          [ 35%]
+tests/test_ingestion.py::test_missing_manifest PASSED                    [ 36%]
+tests/test_ingestion.py::test_invalid_manifest[document_id,filename\nD01,a.pdf\n-missing required columns] PASSED [ 37%]
+tests/test_ingestion.py::test_invalid_manifest[document_id,filename,format\n-manifest is empty] PASSED [ 38%]
+tests/test_ingestion.py::test_invalid_manifest[document_id,filename,format\nD01,a.pdf,pdf\nD01,b.pdf,pdf\n-Duplicate document ID] PASSED [ 40%]
+tests/test_ingestion.py::test_invalid_manifest[document_id,filename,format\nD01,a.pdf,pdf\nD02,a.pdf,pdf\n-Duplicate filename] PASSED [ 41%]
+tests/test_ingestion.py::test_invalid_manifest[document_id,filename,format\nD01,a.docx,docx\n-Unsupported document format] PASSED [ 42%]
+tests/test_ingestion.py::test_invalid_manifest[document_id,filename,format\nD01,../a.pdf,pdf\n-Invalid filename or format] PASSED [ 43%]
+tests/test_ingestion.py::test_invalid_manifest[document_id,filename,format\nD01\n-empty document ID or filename] PASSED [ 44%]
+tests/test_ingestion.py::test_missing_document PASSED                    [ 45%]
+tests/test_model.py::test_successful_response PASSED                     [ 46%]
+tests/test_model.py::test_structured_response PASSED                     [ 47%]
+tests/test_model.py::test_connection_error PASSED                        [ 48%]
+tests/test_model.py::test_timeout_error PASSED                           [ 50%]
+tests/test_model.py::test_http_error PASSED                              [ 51%]
+tests/test_model.py::test_invalid_response PASSED                        [ 52%]
+tests/test_model.py::test_empty_response PASSED                          [ 53%]
+tests/test_schemas.py::test_valid_pdf_record PASSED                      [ 54%]
+tests/test_schemas.py::test_valid_txt_record PASSED                      [ 55%]
+tests/test_schemas.py::test_invalid_pdf_record[changes0] PASSED          [ 56%]
+tests/test_schemas.py::test_invalid_pdf_record[changes1] PASSED          [ 57%]
+tests/test_schemas.py::test_invalid_pdf_record[changes2] PASSED          [ 58%]
+tests/test_schemas.py::test_invalid_pdf_record[changes3] PASSED          [ 60%]
+tests/test_schemas.py::test_invalid_pdf_record[changes4] PASSED          [ 61%]
+tests/test_schemas.py::test_invalid_txt_record[changes0] PASSED          [ 62%]
+tests/test_schemas.py::test_invalid_txt_record[changes1] PASSED          [ 63%]
+tests/test_schemas.py::test_invalid_txt_record[changes2] PASSED          [ 64%]
+tests/test_schemas.py::test_invalid_txt_record[changes3] PASSED          [ 65%]
+tests/test_schemas.py::test_valid_chunk PASSED                           [ 66%]
+tests/test_schemas.py::test_invalid_token_count PASSED                   [ 67%]
+tests/test_schemas.py::test_valid_evidence PASSED                        [ 68%]
+tests/test_schemas.py::test_invalid_similarity_score[-1.5] PASSED        [ 70%]
+tests/test_schemas.py::test_invalid_similarity_score[1.5] PASSED         [ 71%]
+tests/test_schemas.py::test_invalid_similarity_score[nan] PASSED         [ 72%]
+tests/test_schemas.py::test_invalid_similarity_score[inf] PASSED         [ 73%]
+tests/test_schemas.py::test_valid_index_manifest PASSED                  [ 74%]
+tests/test_schemas.py::test_invalid_chunk_overlap PASSED                 [ 75%]
+tests/test_schemas.py::test_valid_answer PASSED                          [ 76%]
+tests/test_schemas.py::test_valid_insufficient_evidence PASSED           [ 77%]
+tests/test_schemas.py::test_missing_source_ids PASSED                    [ 78%]
+tests/test_schemas.py::test_invalid_model_answer[changes0] PASSED        [ 80%]
+tests/test_schemas.py::test_invalid_model_answer[changes1] PASSED        [ 81%]
+tests/test_schemas.py::test_invalid_model_answer[changes2] PASSED        [ 82%]
+tests/test_schemas.py::test_invalid_model_answer[changes3] PASSED        [ 83%]
+tests/test_schemas.py::test_invalid_model_answer[changes4] PASSED        [ 84%]
+tests/test_schemas.py::test_invalid_model_answer[changes5] PASSED        [ 85%]
+tests/test_schemas.py::test_invalid_model_answer[changes6] PASSED        [ 86%]
+tests/test_schemas.py::test_json_round_trip PASSED                       [ 87%]
+tests/test_schemas.py::test_required_json_schema_fields PASSED           [ 88%]
+tests/test_schemas.py::test_valid_final_response PASSED                  [ 90%]
+tests/test_schemas.py::test_answer_without_citations PASSED              [ 91%]
+tests/test_schemas.py::test_duplicate_citations PASSED                   [ 92%]
+tests/test_schemas.py::test_error_response_with_citations PASSED         [ 93%]
+tests/test_schemas.py::test_valid_error_response PASSED                  [ 94%]
+tests/test_schemas.py::test_default_session_state PASSED                 [ 95%]
+tests/test_schemas.py::test_session_isolation PASSED                     [ 96%]
+tests/test_schemas.py::test_valid_latency_metrics PASSED                 [ 97%]
+tests/test_schemas.py::test_negative_latency PASSED                      [ 98%]
+tests/test_schemas.py::test_skipped_stage_latency PASSED                 [100%]
+
+=============================== warnings summary ===============================
+<frozen importlib._bootstrap>:241
+<frozen importlib._bootstrap>:241
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:241
+<frozen importlib._bootstrap>:241
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+<frozen importlib._bootstrap>:241
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 90 passed, 5 warnings in 1.06s ========================
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute

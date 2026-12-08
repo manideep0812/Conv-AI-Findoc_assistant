@@ -1,0 +1,153 @@
+FinDoc Assistant - Document Chunking
+============================================================
+Embedding model: sentence-transformers/all-MiniLM-L6-v2
+Chunk size: 200
+Target overlap: 30
+
+Input document records: 12
+
+============================================================
+Chunk ID: D01-p001-c001
+Document ID: D01
+Filename: Annual_Report_FY2025.pdf
+Page: 1
+Token count: 197
+
+Chunk text:
+DemoCo Industrial Systems Annual Report | FY2025 SYNTHETIC EDUCATIONAL DOCUMENT | NOT A REAL COMPANY DISCLOSURE Financial highlights Reporting basis The financial year FY2025 ended on 31 March 2025. FY2024 ended on 31 March 2024. All financial amounts are in INR crore, unless stated otherwise. Revenue and profitability Revenue from operations was INR 1,250 crore in FY2025 and INR 1,000 crore in FY2024. Operating profit was INR 150 crore in FY2025 and INR 110 crore in FY2024. Operating margin was 12% in FY2025 and 11% in FY2024. Profit after tax was INR 95 crore in FY2025 and INR 72 crore in FY2024. Business profile DemoCo manufactures precision industrial components for domestic equipment manufacturers. FY2025 growth was supported by higher order volumes and new customer programs. All amounts in INR crore unless noted
+
+============================================================
+Chunk ID: D01-p002-c001
+Document ID: D01
+Filename: Annual_Report_FY2025.pdf
+Page: 2
+Token count: 122
+
+Chunk text:
+DemoCo Industrial Systems Annual Report | FY2025 SYNTHETIC EDUCATIONAL DOCUMENT | NOT A REAL COMPANY DISCLOSURE Management discussion Margin performance Although operating margin improved to 12% in FY2025, it remained below the internal target of 14%. Management attributed the remaining margin pressure to higher input costs and temporary underutilization of the new production facility. Operational priorities Management plans to improve capacity utilization and manufacturing efficiency. These initiatives are priorities, not guaranteed outcomes. Reporting note This document is an illustrative educational dataset and is not an actual annual report or audited financial disclosure. All amounts in INR crore unless noted
+
+============================================================
+Chunk ID: D02-p001-c001
+Document ID: D02
+Filename: Financial_Statements_FY2025.pdf
+Page: 1
+Token count: 139
+
+Chunk text:
+DemoCo Industrial Systems Financial Statements | FY2025 SYNTHETIC EDUCATIONAL DOCUMENT | NOT A REAL COMPANY DISCLOSURE Financial position Balance sheet summary As of 31 March 2025, total assets were INR 900 crore, total liabilities were INR 420 crore and shareholders' equity was INR 480 crore. Total borrowings were INR 180 crore and formed part of total liabilities. Borrowings and maturity Of the INR 180 crore borrowings outstanding on 31 March 2025, INR 60 crore is due by 31 March 2026. The remaining INR 120 crore is due after 31 March 2026. Basis The figures are simplified synthetic data for document question answering. All amounts in INR crore unless noted
+
+============================================================
+Chunk ID: D02-p002-c001
+Document ID: D02
+Filename: Financial_Statements_FY2025.pdf
+Page: 2
+Token count: 140
+
+Chunk text:
+DemoCo Industrial Systems Financial Statements | FY2025 SYNTHETIC EDUCATIONAL DOCUMENT | NOT A REAL COMPANY DISCLOSURE Accounting policies Revenue recognition Revenue from the sale of industrial components is recognized when control of the goods passes to the customer, generally upon delivery under the applicable contract. Advance receipts are recorded as contract liabilities until the relevant performance obligation is satisfied. Property, plant and equipment Plant and machinery is carried at cost less accumulated depreciation and impairment, where applicable. Depreciation is calculated using the straight-line method over estimated useful lives. Interest terms The outstanding borrowing balance comprises variable-rate term loans. Interest rates are linked to a contractual benchmark plus a spread. All amounts in INR crore unless noted
+
+============================================================
+Chunk ID: D03-s000-c001
+Document ID: D03
+Filename: Earnings_Call_FY2025.txt
+Section: Preamble
+Source lines: 1-3
+Token count: 34
+
+Chunk text:
+DemoCo Industrial Systems | FY2025 earnings call (synthetic) Educational fictional transcript; not an actual company disclosure. All amounts in INR crore unless otherwise stated.
+
+============================================================
+Chunk ID: D03-s001-c001
+Document ID: D03
+Filename: Earnings_Call_FY2025.txt
+Section: Section 1 - Operating performance
+Source lines: 5-7
+Token count: 32
+
+Chunk text:
+[Section 1 - Operating performance] Analyst: What supported revenue growth in FY2025? Management: Higher order volumes and new customer programs supported revenue growth.
+
+============================================================
+Chunk ID: D03-s002-c001
+Document ID: D03
+Filename: Earnings_Call_FY2025.txt
+Section: Section 2 - Capacity ramp-up
+Source lines: 9-11
+Token count: 47
+
+Chunk text:
+[Section 2 - Capacity ramp-up] Analyst: When will the new production facility reach planned utilization? Management: We aim to improve utilization progressively during FY2026. We have not committed to a specific month or utilization percentage.
+
+============================================================
+Chunk ID: D03-s003-c001
+Document ID: D03
+Filename: Earnings_Call_FY2025.txt
+Section: Section 3 - Working capital
+Source lines: 13-15
+Token count: 40
+
+Chunk text:
+[Section 3 - Working capital] Analyst: What is the working capital priority? Management: We are focusing on reducing collection delays and improving inventory management. We have not disclosed a numerical working capital target.
+
+============================================================
+Chunk ID: D04-p001-c001
+Document ID: D04
+Filename: Investor_Presentation_FY2025.pdf
+Page: 1
+Token count: 91
+
+Chunk text:
+DemoCo Industrial Systems Investor Presentation | FY2025 SYNTHETIC EDUCATIONAL DOCUMENT | NOT A REAL COMPANY DISCLOSURE Business and investment update Capacity expansion During FY2025, the company commissioned a new production facility. The ramp-up is ongoing, and utilization remains below the planned operating level. Capital expenditure Actual capital expenditure in FY2025 was INR 80 crore. Spending primarily supported machinery installation and the new production facility. All amounts in INR crore unless noted
+
+============================================================
+Chunk ID: D04-p002-c001
+Document ID: D04
+Filename: Investor_Presentation_FY2025.pdf
+Page: 2
+Token count: 116
+
+Chunk text:
+DemoCo Industrial Systems Investor Presentation | FY2025 SYNTHETIC EDUCATIONAL DOCUMENT | NOT A REAL COMPANY DISCLOSURE FY2026 outlook Planned capital expenditure Management expects capital expenditure of INR 100 crore in FY2026, mainly for automation and capacity optimization. This is a forward-looking plan and is subject to approvals, market conditions and execution risks. Outlook qualification The FY2026 plan is not an actual expense incurred and is not a guaranteed commitment. The company has not provided a numerical FY2026 revenue forecast in this presentation. All amounts in INR crore unless noted
+
+============================================================
+Chunk ID: D05-p001-c001
+Document ID: D05
+Filename: Risk_Management_Report_FY2025.pdf
+Page: 1
+Token count: 95
+
+Chunk text:
+DemoCo Industrial Systems Risk Management Report | FY2025 SYNTHETIC EDUCATIONAL DOCUMENT | NOT A REAL COMPANY DISCLOSURE Operational and market risks Input cost risk Steel and other raw-material prices may fluctuate. Higher procurement costs may reduce profitability when price increases cannot be passed on to customers. Customer concentration Dependence on a limited number of major equipment manufacturers exposes the company to changes in customer demand. Management seeks to diversify its customer base. All amounts in INR crore unless noted
+
+============================================================
+Chunk ID: D05-p002-c001
+Document ID: D05
+Filename: Risk_Management_Report_FY2025.pdf
+Page: 2
+Token count: 111
+
+Chunk text:
+DemoCo Industrial Systems Risk Management Report | FY2025 SYNTHETIC EDUCATIONAL DOCUMENT | NOT A REAL COMPANY DISCLOSURE Financial risks Liquidity risk The company monitors forecast cash flows and upcoming debt repayments. A delay in customer collections could reduce available liquidity. Interest-rate risk Variable-rate borrowings expose the company to changes in benchmark interest rates. Management monitors interest-rate movements and financing costs. Risk disclosure Risk descriptions are qualitative and do not provide a probability of default or a prediction of future financial performance. All amounts in INR crore unless noted
+
+============================================================
+CHUNKING SUMMARY
+============================================================
+Input records: 12
+Total chunks: 12
+Unique chunk IDs: 12
+
+Chunks per document:
+D01: 2
+D02: 2
+D03: 4
+D04: 2
+D05: 2
+
+Minimum tokens: 32
+Maximum tokens: 197
+Average tokens: 97.00
+Total tokens: 1164
+Corpus revision: f1a84332e46bc630022fb0dd78d7f20938e03f30d423703cd70594980f9ed7fb
+Chunking time including tokenizer loading: 1.1776 seconds
+Chunking: PASS

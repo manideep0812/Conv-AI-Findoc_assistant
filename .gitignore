@@ -1,19 +1,19 @@
-# Local environments and secrets
+.env
 .venv/
 venv/
-.env
-.env.*
-!.env.example
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.ipynb_checkpoints/
 .DS_Store
-# Generated local state; rebuild from source documents
-/data/index/*
-!/data/index/.gitkeep
+.vscode/
+.idea/
 *.sqlite
 *.sqlite3
+*.sqlite3-*
 *.db
-# Do not commit arbitrary local runtime logs; copy reviewed synthetic evidence explicitly
-*.log
+*.db-*
+data/index/
+data/index.json
+FinDoc_Batch*/
+*.zip
+*.tar.gz
