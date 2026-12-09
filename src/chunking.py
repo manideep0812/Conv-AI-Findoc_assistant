@@ -29,6 +29,15 @@ class ChunkConfig:
     chunk_overlap: int = 30
 
     def __post_init__(self):
+        if not isinstance(self.embedding_model, str) or not self.embedding_model.strip():
+            raise ValueError("Embedding model must not be empty.")
+
+        if type(self.chunk_size) is not int:
+            raise ValueError("Chunk size must be an integer.")
+
+        if type(self.chunk_overlap) is not int:
+            raise ValueError("Chunk overlap must be an integer.")
+
 
         if self.chunk_size <= 0:
             raise ValueError(

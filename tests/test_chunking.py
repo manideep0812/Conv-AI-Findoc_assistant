@@ -450,3 +450,31 @@ def test_source_prefixes(records):
     assert "D02-p002" in prefixes
     assert "D03-s000" in prefixes
     assert "D03-s003" in prefixes
+ 
+ 
+@pytest.mark.parametrize("model", ["", " ", None])
+
+def test_invalid_embedding_model(model):
+
+    with pytest.raises(ValueError, match="Embedding model"):
+
+        ChunkConfig(embedding_model=model)
+ 
+ 
+@pytest.mark.parametrize("size", [100.5, "200", True])
+
+def test_non_integer_chunk_size(size):
+
+    with pytest.raises(ValueError, match="Chunk size"):
+
+        ChunkConfig(chunk_size=size)
+ 
+ 
+@pytest.mark.parametrize("overlap", [10.5, "30", False])
+
+def test_non_integer_chunk_overlap(overlap):
+
+    with pytest.raises(ValueError, match="Chunk overlap"):
+
+        ChunkConfig(chunk_overlap=overlap)
+
