@@ -1,14 +1,14 @@
-Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 14552.27it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11171.79it/s]
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/Users/naraharimanideep/Documents/Conv AI Assignment1/findoc-phase1-clean/src/embeddings.py:17: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+/Users/naraharimanideep/Documents/Conv AI Assignment1/findoc-team/src/embeddings.py:17: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
   self.dimension = int(self.model.get_sentence_embedding_dimension())
 Model: sentence-transformers/all-MiniLM-L6-v2; dimension: 384; device: CPU
-Model loading: 1.288 s
-Index build: 0.179 s; vectors: 12; index: IndexFlatIP
+Model loading: 1.300 s
+Index build: 0.181 s; vectors: 12; index: IndexFlatIP
 Persisted index reload: PASS
 
 UC01: What was revenue from operations in FY2025?
-Expected: D01-p001-c001; rank: 2; latency: 7.28 ms
+Expected: D01-p001-c001; rank: 2; latency: 7.78 ms
   D03-s001-c001: 0.6274
   D01-p001-c001: 0.5496
   D04-p001-c001: 0.5132
@@ -16,7 +16,7 @@ Expected: D01-p001-c001; rank: 2; latency: 7.28 ms
   D04-p002-c001: 0.4158
 
 UC02: What prevented profitability from reaching management's margin target?
-Expected: D01-p002-c001; rank: 1; latency: 5.19 ms
+Expected: D01-p002-c001; rank: 1; latency: 5.57 ms
   D01-p002-c001: 0.3631
   D03-s003-c001: 0.3530
   D03-s001-c001: 0.3334
@@ -24,7 +24,7 @@ Expected: D01-p002-c001; rank: 1; latency: 5.19 ms
   D01-p001-c001: 0.2318
 
 UC03: When does the company record revenue for products sold?
-Expected: D02-p002-c001; rank: 1; latency: 5.28 ms
+Expected: D02-p002-c001; rank: 1; latency: 4.47 ms
   D02-p002-c001: 0.3931
   D01-p001-c001: 0.3772
   D03-s001-c001: 0.3675
@@ -32,7 +32,7 @@ Expected: D02-p002-c001; rank: 1; latency: 5.28 ms
   D03-s000-c001: 0.2907
 
 UC04a: How much debt was outstanding at FY2025 year-end?
-Expected: D02-p001-c001; rank: 1; latency: 5.17 ms
+Expected: D02-p001-c001; rank: 1; latency: 5.16 ms
   D02-p001-c001: 0.4825
   D04-p001-c001: 0.4182
   D02-p002-c001: 0.4173
@@ -48,12 +48,12 @@ Expected: D02-p001-c001; rank: 1; latency: 4.69 ms
   D04-p002-c001: 0.4470
 
 UC05: What is the planned FY2026 capital expenditure and is it guaranteed?
-Expected: D04-p002-c001; rank: 1; latency: 4.53 ms
+Expected: D04-p002-c001; rank: 1; latency: 4.93 ms
   D04-p002-c001: 0.6411
   D04-p001-c001: 0.6041
 
 UC06: What did management say about improving working capital?
-Expected: D03-s003-c001; rank: 1; latency: 4.59 ms
+Expected: D03-s003-c001; rank: 1; latency: 4.87 ms
   D03-s003-c001: 0.5481
   D01-p002-c001: 0.3321
   D03-s001-c001: 0.3153
@@ -64,6 +64,6 @@ Negative retrieval check: PASS (Unknown document ID: D99)
 
 Hit@1: 6/7 (85.7%)
 Hit@5: 7/7 (100.0%)
-Mean query latency: 5.25 ms
+Mean query latency: 5.35 ms
 Note: UC04b uses an already resolved query; conversational memory is not tested here.
 Retrieval verification: PASS
