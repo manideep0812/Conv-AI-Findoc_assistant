@@ -1,12 +1,44 @@
-# Team ownership plan (proposed; fill with actual details)
+# FinDoc Assistant — recorded team contributions
 
-Group ID: TBD. Coordinator: TBD. Confirm all four registration numbers and P15 calculation.
+Group 88 | P15 | Assignment 1, Phase I | BITS Pilani WILP
 
-| Member | Name / registration | Proposed technical owner | Test/experiment | Cross-review | Actual commit / challenge / video |
-|---|---|---|---|---|---|
-| 1 | TBD | PDF/TXT extraction, chunking and metadata | Extraction and chunking tests | Member 2 | TBD |
-| 2 | TBD | Embeddings, index and semantic retrieval | Retrieval experiments | Member 3 | TBD |
-| 3 | TBD | Grounded generation, schema and citation validation | Generation tests | Member 4 | TBD |
-| 4 | TBD | Conversation manager, state and UI integration | Multi-turn and negative tests | Member 1 | TBD |
+Group coordinator: Narahari Manideep (2025AA05524).
 
-Each member must deliver at least one tested code component, one experimental/review artifact, one cross-module review, a personal executable demo and an individual AI-use declaration. Fill actual commit IDs, code paths, challenge/resolution and video timestamps after work. No fabricated evidence.
+Registration-number calculation: ((5524 + 5526 + 5016 + 5198) mod 50) + 1 = (21264 mod 50) + 1 = 15.
+
+## Recorded technical responsibilities and commits
+
+| Member / registration | Assigned component and source paths | Recorded contribution and commit |
+|---|---|---|
+| Narahari Manideep — 2025AA05524 | Architecture, shared schemas, ingestion baseline, `src/embeddings.py`, `src/vector_store.py`, `src/retriever.py`, `scripts/check_retrieval.py` | [c66a5c2](https://github.com/manideep0812/Conv-AI-Findoc_assistant/commit/c66a5c2) — shared foundation and retrieval integration; [f085ca1](https://github.com/manideep0812/Conv-AI-Findoc_assistant/commit/f085ca1) and [2841626](https://github.com/manideep0812/Conv-AI-Findoc_assistant/commit/2841626) — final execution evidence |
+| Raghavendra V — 2025AA05526 | `src/model.py`, `src/prompts.py`, `src/generator.py`, `src/validation.py`, `tests/test_model.py`, `tests/test_rag.py`; requirements and use cases | [ae53fdb](https://github.com/manideep0812/Conv-AI-Findoc_assistant/commit/ae53fdb) — RAG reference integration and nine RAG tests |
+| Chitta Ranjan Mohanta — 2025AA05016 | `src/memory.py`, `src/orchestrator.py`, `app.py`, `scripts/check_chatbot.py`, `tests/test_chatbot.py` | [07472f9](https://github.com/manideep0812/Conv-AI-Findoc_assistant/commit/07472f9) — conversation and UI reference integration |
+| Kashika Yadav — 2025AA05198 | `src/chunking.py`, `tests/test_chunking.py`; document preprocessing validation | [b0b9456](https://github.com/manideep0812/Conv-AI-Findoc_assistant/commit/b0b9456) — chunking configuration validation and nine edge-case tests |
+
+The earlier prototype and its original development history are preserved on `reference/baseline`. Importing previously developed files into a branch is integration work, not evidence of original authorship. Code and tests received AI assistance; see `docs/ai_use_log.md` and the report disclosure. The final integrated execution was performed by Manideep on the shared Mac environment, not independently on all four computers.
+
+## Component evidence and technical discussion
+
+| Member | Recorded evidence (central execution) | Technical issue to explain |
+|---|---|---|
+| Manideep | Retrieval evaluation: Hit@1 6/7, Hit@5 7/7; persisted index reload passed; final 71 unit tests | Revenue source at rank 2; using top-five passages preserved access to the correct source. |
+| Raghavendra | 7 model tests and 9 RAG tests passed | Structured JSON and fabricated-source rejection; UC01/UC02 completeness remains a limitation. |
+| Chitta Ranjan Mohanta | 5 conversation tests passed; UC04a/UC04b context and N03 clarification passed | Resolving follow-up references using session state; clarification when context is absent. |
+| Kashika | 32 chunking tests passed, including 9 added cases | Rejecting empty embedding model names and invalid non-integer chunk parameters. |
+
+Full evidence: [unit tests](evidence/logs/final_unit_tests.txt), [retrieval](evidence/logs/final_retrieval.txt) and [conversation execution](evidence/logs/final_evaluation.txt).
+
+## Cross-module review assignments recorded in the Group 88 report
+
+| Member | Cross-module review name listed in report section 7.1 |
+|---|---|
+| Narahari Manideep | Chitta Ranjan Mohanta |
+| Raghavendra V | Narahari Manideep |
+| Chitta Ranjan Mohanta | Raghavendra V |
+| Kashika Yadav | Narahari Manideep |
+
+These names reproduce the report's review column; they do not independently establish the direction, scope, completion or outcome of a review. Attach actual review references after confirmation by the members.
+
+## Individual verification
+
+The report's contribution matrix and this file use the same member/commit assignments. Individual execution during the recorded demonstration, actual cross-module review references, personal AI-use declarations and signed contribution declarations must be verified with the members. No individual execution, review or video timestamp is asserted without evidence. See the final report and `STREAM_LINK.txt` for the verified recording and timestamps once supplied.

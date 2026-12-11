@@ -13,4 +13,4 @@ Proposed project targets, not professor-mandated thresholds or observed results.
 | Negative input and unsupported queries | 100% of designated cases safely handled | No fabricated data or unhandled exceptions |
 | Latency | Measure median retrieval and end-to-end time; no preset SLA | Record hardware, warm/cold state and timing |
 
-Do not index evaluation answers. Keep development tuning queries separate from held-out evaluation queries. Reference cases in the starter corpus are planned tests, not measured results. Add independent held-out questions before experiments. Record actual failures and limitations.
+Do not index evaluation answers. Keep development tuning queries separate from held-out evaluation queries. Reference cases in the starter corpus are planned tests, not measured results. The recorded Phase I evaluation used seven answerable turns and three negative cases, not the proposed independent 20-question set. The larger held-out evaluation remains future work. See the final logs for measured results and limitations.

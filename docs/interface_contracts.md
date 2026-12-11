@@ -1,4 +1,4 @@
-# Shared component contracts (proposed)
+# Shared component contracts — Phase I
 
 All paths relative to project root. IDs are stable within a corpus revision; page numbers 1-based. TXT sections preserve document headings and optional line range. A source locator is either a PDF page or TXT section/lines, not both. All examples use fictional corpus data.
 
@@ -29,4 +29,4 @@ Allowed model statuses: answered, insufficient_evidence, clarification. Applicat
 
 `TurnTrace`: trace_id, session_id, original_query, resolved_query, action, document_filter, ranked evidence IDs + scores, model status, validated status, latency_ms (retrieval, generation, total), error stage (if any). A skipped stage is null, not zero. No fabricated timings. Avoid secrets and private data; synthetic test traces can be retained as evidence.
 
-Implement shared dataclasses/Pydantic schemas in D3 after team review. These contracts are design only, not executable code.
+The executable data contracts are defined in `src/schemas.py`; this document summarizes the interfaces. See the source and execution logs for actual validation behavior.

@@ -1,6 +1,6 @@
 # D1 — Conversational scenarios
 
-Six planned functional scenarios (five minimum required). UC06 adds explicit TXT-format coverage. These are expected results, not actual executions. Synthetic corpus only.
+Six functional use cases on the synthetic corpus. This table defines expected behavior; observed outputs and traces are in `../evidence/logs/final_evaluation.txt`. UC04 is executed as UC04a and UC04b.
 
 | ID | Task goal | User input | Prior context | Expected system operation | Expected response | Expected source | Measurable success condition | Lessons |
 |---|---|---|---|---|---|---|---|---|
@@ -11,10 +11,10 @@ Six planned functional scenarios (five minimum required). UC06 adds explicit TXT
 | UC05 | Distinguish a management plan from actual performance | According to the investor presentation, what is the planned FY2026 capital expenditure, and is it guaranteed? | None | Filter by document name or source; retrieve outlook and generate qualified response. | INR 100 crore planned for FY2026; subject to approvals, market conditions and execution risks; not guaranteed. | Investor_Presentation_FY2025.pdf p.2 | Correct period and value, plan not actual or guaranteed; cite specified document. | L2–L3, L6–L8 |
 | UC06 | Retrieve management commentary from TXT | What did management say about improving working capital? | None | Retrieve earnings call section, preserve TXT provenance. | Reduce collection delays and improve inventory management; no numerical target disclosed. | Earnings_Call_FY2025.txt section 3 | Both priorities correctly stated and section reference valid. | L2, L6–L8 |
 
-## Additional negative test plan (D4 preparation, not execution)
+## Negative scenarios (expected behavior)
 
 | ID | Input | Expected result |
 |---|---|---|
 | N01 | What is its share price today? | Insufficient evidence; no invented live price. |
 | N02 | Empty/whitespace input | Validation error; no retrieval or LLM call. |
-| N03 (optional) | Missing index or unavailable model | Controlled error; no fabricated answer. |
+| N03 | How much of that is due within the following financial year? (fresh session) | Clarification; no retrieval or LLM call. |

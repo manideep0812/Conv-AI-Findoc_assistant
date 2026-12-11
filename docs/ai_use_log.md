@@ -1,8 +1,8 @@
-# AI assistance log (draft; complete and verify as a team)
+# AI assistance log
 
 | Tool | Purpose | Assisted files | Student changes and verification | Member |
 |---|---|---|---|---|
-| ChatGPT | Draft D1/D2 and synthetic dataset; assemble D3.1 scaffold and setup checker | docs/, data/, README.md, requirements.txt, scripts/check_setup.py | Pending actual review and execution | Pending |
+| ChatGPT | Draft D1/D2 and synthetic dataset; assemble D3.1 scaffold and setup checker | docs/, data/, README.md, requirements.txt, earlier setup checker (removed from final snapshot) | Integrated implementation executed centrally; individual review confirmation belongs in the contribution records | Group-level assistance |
 
 Each member must complete their own AI-use declaration; do not claim unperformed verification.
 
@@ -54,3 +54,9 @@ Each member must complete their own AI-use declaration; do not claim unperformed
 - **Verification:** Five documents successfully processed into 12 records. All 18 ingestion tests and all 67 cumulative regression tests passed.
 - **Observed limitations:** Repeated PDF headers and footers, no OCR support and non-blocking SWIG-related deprecation warnings.
 - **Evidence:** Document ingestion and regression testing logs stored in `evidence/logs/`.
+
+## Final integration and documentation assistance
+
+ChatGPT assisted with project planning, code scaffolding (including schemas, ingestion, model, retrieval and conversation components), debugging, regression tests, Git workflow, report and documentation revisions. The sample report also records Claude assistance with an earlier prototype and report structure. The earlier prototype and final implementation are distinct; their history is preserved in Git. Qwen2.5:3b is the local runtime generation model and MiniLM is the embedding model, not evidence of human authorship.
+
+Manideep executed the final integrated tests and evaluations on the shared Mac: 71/71 unit tests, 7/7 Hit@5 and 8/10 automated conversation checks. This verifies the recorded run, not each member's independent execution or review. Group 88 report section 9.1 still requires member-specific descriptions of AI-assisted parts. The report and contribution declarations must describe each member's actual assistance, modifications, review and demonstration. This documentation revision also received ChatGPT assistance.

@@ -3,14 +3,16 @@
 **Course:** Conversational AI (S1-26_AIMLCZG521), BITS Pilani WILP  
 **Assessment:** Assignment 1 — Phase I  
 **Allotted project:** P15 — Document Knowledge Q&A Assistant  
-**Application:** Financial Document Knowledge Q&A Assistant (FinDoc Assistant)  
-**Status:** Proposed D1 draft; team review required.
+**Application:** FinDoc Q&A Assistant (Financial Document Knowledge Q&A Assistant)  
+**Status:** Group 88 Phase I implementation; evaluation limitations are recorded in README and the report.
 
 ## Project allocation
-Four-member group; group ID, names, registration numbers and coordinator to be completed by the team. Calculate P = ((A+B+C+D) mod 50)+1 using the last four numerical digits of each member's BITS ID and include the actual computation in the report. P15 is supplied by the user; the IDs have not been independently verified.
+Group 88. Coordinator: Narahari Manideep (2025AA05524).
+Members: Raghavendra V (2025AA05526), Chitta Ranjan Mohanta (2025AA05016), Kashika Yadav (2025AA05198).
+P = ((5524 + 5526 + 5016 + 5198) mod 50) + 1 = (21264 mod 50) + 1 = 15 (P15).
 
 ## Problem statement
-Financial documents contain extensive information about performance, operations, risks and outlook. Investors, analysts, researchers and finance students may spend considerable time searching lengthy reports, while keyword search may fail to match semantically equivalent questions and an ungrounded LLM can produce unsupported financial facts. FinDoc Assistant will support natural-language questions over permitted PDF and TXT documents by extracting text, chunking it, indexing semantic embeddings and retrieving relevant passages for grounded answer generation. It will maintain multi-turn context, validate responses and attach document/page or TXT section references. It will explicitly report insufficient evidence rather than fabricate information. The expected benefit is easier and more traceable access to financial disclosures; no investment recommendations or live market data are provided.
+Financial documents contain extensive information about performance, operations, risks and outlook. Investors, analysts, researchers and finance students may spend considerable time searching lengthy reports, while keyword search may fail to match semantically equivalent questions and an ungrounded LLM can produce unsupported financial facts. FinDoc Assistant supports natural-language questions over permitted PDF and TXT documents by extracting text, chunking it, indexing semantic embeddings and retrieving relevant passages for grounded answer generation. It maintains multi-turn context, validates responses and attaches document/page or TXT section references. It reports insufficient evidence rather than fabricate information. The expected benefit is easier and more traceable access to financial disclosures; no investment recommendations or live market data are provided.
 
 ## Users and benefit
 Retail investors, financial analysts, equity researchers, finance students and business professionals seeking specific financial disclosures. Conversational interaction supports paraphrases and follow-up questions, avoiding repeated manual searches.

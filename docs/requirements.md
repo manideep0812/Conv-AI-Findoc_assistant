@@ -28,3 +28,7 @@
 | NFR04 | Reproducible installation, dependency versions, README and safe data |
 | NFR05 | Modular, independently testable code; meaningful four-member ownership |
 | NFR06 | Measure retrieval and end-to-end latency on stated hardware; handle errors without crashing |
+
+## Evaluation evidence
+
+These are acceptance requirements, not claims that every criterion passed. The final evaluation and its limitations are recorded in `../README.md` and `../evidence/logs/final_evaluation.txt`. UC01 and UC02 did not meet all answer-completeness checks.
