@@ -28,8 +28,6 @@ Each member must complete their own AI-use declaration; do not claim unperformed
 - **AI tool:** ChatGPT
 - **Purpose:** Pydantic schema implementation, validation rules, automated testing and documentation assistance.
 - **Affected files:**
-  - `src/schemas.py`
-  - `tests/test_schemas.py`
   - `README.md`
 - **AI contribution:** Suggested schema implementations based on the existing D2 interface contracts, validation rules, positive and negative test cases, and documentation.
 - **Human contribution:** Integrated the implementation, executed schema verification commands, generated the JSON schema, performed automated tests and collected execution evidence.
