@@ -2,7 +2,8 @@
 
 BITS Pilani WILP | Conversational AI (S1-26_AIMLCZG521) | Assignment 1, Phase I | Group 88
 
-Group coordinator: Narahari Manideep (2025AA05524). Report: Group_88_A1_PhaseI_Report.pdf.
+Group coordinator: Narahari Manideep (2025AA05524). 
+Report: Group_88_A1_PhaseI_Report.pdf.
 
 FinDoc Assistant answers natural-language questions about a fictional company's financial documents. It retrieves relevant text from five synthetic DemoCo disclosures and generates an answer with document/page or TXT section/line references. It supports follow-up questions, requests clarification for ambiguous references and abstains from unsupported requests. It does not provide live prices, investment recommendations or financial forecasts beyond the documents.
 
