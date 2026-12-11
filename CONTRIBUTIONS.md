@@ -19,12 +19,12 @@ The earlier prototype and its original development history are preserved on `ref
 
 ## Component evidence and technical discussion
 
-| Member | Recorded evidence (central execution) | Technical issue to explain |
-|---|---|---|
-| Manideep | Retrieval evaluation: Hit@1 6/7, Hit@5 7/7; persisted index reload passed; final 71 unit tests | Revenue source at rank 2; using top-five passages preserved access to the correct source. |
-| Raghavendra | 7 model tests and 9 RAG tests passed | Structured JSON and fabricated-source rejection; UC01/UC02 completeness remains a limitation. |
-| Chitta Ranjan Mohanta | 5 conversation tests passed; UC04a/UC04b context and N03 clarification passed | Resolving follow-up references using session state; clarification when context is absent. |
-| Kashika | 32 chunking tests passed, including 9 added cases | Rejecting empty embedding model names and invalid non-integer chunk parameters. |
+| Member | Recorded evidence (central execution) | Technical challenge and resolution | Video timestamp |
+|---|---|---|---|
+| Manideep | Retrieval: Hit@1 6/7, Hit@5 7/7; index reload passed; 71 unit tests | Revenue source ranked second; top-five retrieval kept it in the evidence. | 00:06–05:00 |
+| Raghavendra | 7 model tests and 9 RAG tests passed | Ensuring source IDs are genuine; validator rejects IDs outside the retrieved evidence. | 05:00–09:38 |
+| Chitta Ranjan Mohanta | 5 conversation tests passed; follow-up and clarification cases passed | Distinguishing follow-ups from new topics; explicit topic detection overrides stored context. | 09:38–12:55 |
+| Kashika | 32 chunking tests passed, including 9 added cases | Invalid settings could reach indexing; added configuration checks. | 12:55–18:42 |
 
 Full evidence: [unit tests](evidence/logs/final_unit_tests.txt), [retrieval](evidence/logs/final_retrieval.txt) and [conversation execution](evidence/logs/final_evaluation.txt).
 
@@ -41,7 +41,7 @@ These names reproduce the report's review column; they do not independently esta
 
 ## Individual verification
 
-The report's contribution matrix and this file use the same member/commit assignments. Individual execution during the recorded demonstration, actual cross-module review references, personal AI-use declarations and signed contribution declarations must be verified with the members. No individual execution, review or video timestamp is asserted without evidence. See the final report and `STREAM_LINK.txt` for the verified recording and timestamps once supplied.
+The report and this file use the same member, commit and timestamp assignments. The recording link is in STREAM_LINK.txt.
 
 <!-- group88-manual-start -->
 ## Additional group-level manual evidence — 11 December 2026
