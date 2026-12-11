@@ -144,7 +144,7 @@ Phase II will build on this repository: targeted retrieval from multiple documen
 
 ## Team and submission
 
-See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for the four members' recorded code integration, improvements and test evidence. The `reference/baseline` branch retains the earlier prototype and its history. AI-assisted development is described in [docs/ai_use_log.md](docs/ai_use_log.md); the report also includes an AI-use disclosure. The Phase I submission tag is `assignment-1` (create it only after final submission files are complete). The recording URL is maintained separately in [STREAM_LINK.txt](STREAM_LINK.txt). The required report filename is `Group_88_A1_PhaseI_Report.pdf`.
+See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for the four members' recorded code integration, improvements and test evidence. The `reference/baseline` branch retains the earlier prototype and its history. AI-assisted development is described in [docs/ai_use_log.md](docs/ai_use_log.md); the report also includes an AI-use disclosure. The Phase I submission tagged as `assignment-1`. The recording URL is maintained separately in [STREAM_LINK.txt](STREAM_LINK.txt). The required report filename is `Group_88_A1_PhaseI_Report.pdf`.
 
 <!-- group88-manual-start -->
 ## Manual Streamlit evaluation — 11 December 2026
