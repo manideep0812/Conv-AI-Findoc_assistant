@@ -42,3 +42,11 @@ These names reproduce the report's review column; they do not independently esta
 ## Individual verification
 
 The report's contribution matrix and this file use the same member/commit assignments. Individual execution during the recorded demonstration, actual cross-module review references, personal AI-use declarations and signed contribution declarations must be verified with the members. No individual execution, review or video timestamp is asserted without evidence. See the final report and `STREAM_LINK.txt` for the verified recording and timestamps once supplied.
+
+<!-- group88-manual-start -->
+## Additional group-level manual evidence — 11 December 2026
+
+Manual Streamlit evaluation (11 December 2026): 12 requests, 8 full passes, 2 partial passes and 2 failures (66.7% full-pass rate). Six of ten functional/edge requests fully passed, two were partial and two failed; both negative tests passed. This is a separate, targeted manual run, not a replacement for the 10 December automated result (8/10, including 5/7 functional and 3/3 negative). The manual IDs are ordered for demonstration and differ from the original automated IDs; the mapping is in docs/use_cases.md. The historical scripts, reference cases, and logs are unchanged.
+
+[Manual screenshots and results](evidence/manual_2026-12-11/README.md). These screenshots are group-level evidence, not proof of individual member execution. Existing contribution commits and review records are unchanged.
+<!-- group88-manual-end -->

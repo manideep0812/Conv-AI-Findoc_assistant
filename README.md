@@ -144,3 +144,13 @@ Phase II will build on this repository: targeted retrieval from multiple documen
 ## Team and submission
 
 See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for the four members' recorded code integration, improvements and test evidence. The `reference/baseline` branch retains the earlier prototype and its history. AI-assisted development is described in [docs/ai_use_log.md](docs/ai_use_log.md); the report also includes an AI-use disclosure. The Phase I submission tag is `assignment-1` (create it only after final submission files are complete). The recording URL is maintained separately in [STREAM_LINK.txt](STREAM_LINK.txt). The required report filename is `Group_88_A1_PhaseI_Report.pdf`.
+
+<!-- group88-manual-start -->
+## Manual Streamlit evaluation — 11 December 2026
+
+Manual Streamlit evaluation (11 December 2026): 12 requests, 8 full passes, 2 partial passes and 2 failures (66.7% full-pass rate). Six of ten functional/edge requests fully passed, two were partial and two failed; both negative tests passed. This is a separate, targeted manual run, not a replacement for the 10 December automated result (8/10, including 5/7 functional and 3/3 negative). The manual IDs are ordered for demonstration and differ from the original automated IDs; the mapping is in docs/use_cases.md. The historical scripts, reference cases, and logs are unchanged.
+
+Manual UC06 omitted the actual 12% margin; UC07 included unrelated capital expenditure. E01 abstained despite the margin target existing in the corpus, and E02 discussed revenue growth instead of recognition policy. The screenshots establish the observed behaviour, not the internal cause; retrieval ranking, query interpretation and generation require further trace analysis. Clear full questions worked better in this run. No new latency or retrieval metrics were collected from the screenshots.
+
+[Demonstration use cases](docs/use_cases.md) · [Manual results and screenshots](evidence/manual_2026-12-11/README.md).
+<!-- group88-manual-end -->

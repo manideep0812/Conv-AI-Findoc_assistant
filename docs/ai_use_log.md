@@ -60,3 +60,9 @@ Each member must complete their own AI-use declaration; do not claim unperformed
 ChatGPT assisted with project planning, code scaffolding (including schemas, ingestion, model, retrieval and conversation components), debugging, regression tests, Git workflow, report and documentation revisions. The sample report also records Claude assistance with an earlier prototype and report structure. The earlier prototype and final implementation are distinct; their history is preserved in Git. Qwen2.5:3b is the local runtime generation model and MiniLM is the embedding model, not evidence of human authorship.
 
 Manideep executed the final integrated tests and evaluations on the shared Mac: 71/71 unit tests, 7/7 Hit@5 and 8/10 automated conversation checks. This verifies the recorded run, not each member's independent execution or review. Group 88 report section 9.1 still requires member-specific descriptions of AI-assisted parts. The report and contribution declarations must describe each member's actual assistance, modifications, review and demonstration. This documentation revision also received ChatGPT assistance.
+
+<!-- group88-manual-start -->
+## Manual evaluation documentation update — 11 December 2026
+
+ChatGPT assisted with transcription, classification, and alignment of the report and repository documentation using the actual browser screenshots supplied by the team. No application code or automated evaluation logs were changed.
+<!-- group88-manual-end -->
